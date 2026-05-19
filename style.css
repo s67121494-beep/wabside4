@@ -1,0 +1,245 @@
+@font-face {
+    font-family: 'h1';
+    src: url( asset/fo0nt/BodoniModa_9pt-Regular.ttf);
+}
+@font-face {
+    font-family: 'p';
+    src: url(asset/fo0nt/DMSans_18pt-Regular.ttf);
+}
+:root{
+    --white:#FFFFFF;
+    --brownd:#644135;
+    --balck:#000;
+    --fade:#0000;
+}
+.p{
+    font-family: 'p';
+}
+.h1{
+    font-family: 'h1';
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style: none;
+}
+.link_hed{
+    text-transform: uppercase;
+    font-family: 'p';
+    font-size: 18px;
+    color: var(--white);
+    
+}
+.link_hed a{
+   text-decoration: underline;
+   color: var(--white);
+}
+.top_adj{
+    background-color: var(--brownd);
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+.logo{
+    max-width: 50px;
+}
+.link a{
+    font-size: 20px;
+    color: var(--balck);
+    font-family: 'p';
+     transition: all 0.5s ease-in-out;
+}
+.link{
+    padding: 2px 12px;
+}
+.link a:hover{
+    font-size: 20px;
+    color: var(--brownd);
+    font-family: 'p';
+   
+}
+.border-end{
+    color: var(--brownd);
+}
+.hero h1{
+    font-size: 48px;
+    max-width: 700px;
+    text-align: center;
+    color: var(--white);
+    margin: 30px 0;
+    text-transform: uppercase;
+
+}
+.hero p{
+    font-size: 20px;
+    color: var(--white);
+    text-align: center;
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.btn_costome{
+    padding: 13px 23px;
+    color: var(--brownd);
+    background-color: var(--white);
+    border: 2px solid var(--white);
+    font-size: 20px;
+    font-family: 'p';
+    
+}
+.btn_costome:hover{
+     color: var(--white);
+     background-color: var(--fade);
+      transition: all 0.5s ease-in-out;
+}
+.hero5{
+    background-image: url(asset/img/hero5.png) ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 350px 0 300px;
+}
+.img_box{
+    display: block;
+    overflow: hidden;
+    
+}
+.img_box .img_box_sub{
+    
+    transition: all 0.5s ease-in-out;
+   
+}
+.img_box .img_box_sub:hover{
+    transform: scale(1.1);
+
+
+}
+.wid{
+    max-width: 655px;
+}
+.wid_x p{
+ font-size: 20px;
+ padding:  35px 0;
+ max-width: 654px;
+}
+.butn{
+  padding: 13px 23px;
+  font-size: 20px;
+  background-color: var(--brownd);
+  border: 2px solid var(--brownd);
+  color: var(--white);
+  font-family: 'p';
+   transition: all 0.5s ease-in-out;
+
+}
+.butn:hover{
+    background-color: var(--fade);
+   color: var(--brownd);
+}
+.wid-y h4{
+    font-size: 20px;
+    color: var(--balck);
+    font-family: 'p';
+}
+body{
+    font-size: 20px;
+    font-family: 'p';
+}
+.wid-y h2{
+    font-size: 48px;
+    color: var(--balck);
+    font-family: 'h1';
+    color: var(--brownd);
+    padding: 41px 0;
+    max-width: 700px;
+    text-transform: uppercase;
+    
+}
+ .link-list{
+ display: flex;
+}
+.wid2{
+    max-width: 793px;
+}
+.about{
+    padding-top: 121px;
+    padding-bottom: 128px;
+}
+.category h4{
+ text-align: center;
+ font-size: 20px;
+ color: var(--balck);
+}
+.category h2{
+    font-size: 48px;
+     padding: 40px 0 50px;
+     text-align: center;
+     font-family: 'h1';
+     color: var(--brownd);
+}
+.category{
+    text-align: center;
+}
+.wid3 p{
+    font-size: 20px;
+    font-family: 'h1';
+    color: var(--balck);
+}
+@media (max-width:1400px){
+ .link-list{
+    display: none;
+}
+.category h2{
+    font-size: 40px;
+}
+.wid-y h2{
+    font-size: 40px;
+}
+.hero h1{
+    font-size: 40px;
+}
+
+}
+@media (max-width:992px) {
+    .about{
+         text-align: center;
+    }
+    .wid_x figure{
+        margin: 0 auto;
+    }
+    .wid_x p{
+        margin: 0 auto;
+    }
+     .wid_x{
+        margin-bottom: 30px;
+     }
+     .wid-y h2{
+        margin: 0 auto;
+     }
+      .wid-y figure{
+        margin: 0 auto;
+      }
+     body{
+        font-size: 18px;
+     }
+     .category  h4{
+        font-size: 18px;
+        
+     }
+     .wid3 p{
+        font-size: 16px;
+     }
+     .category h2{
+        font-size: 30px;
+     }
+     .wid-y h2{
+    font-size: 30px;
+}
+.hero h1{
+    font-size: 30px;
+}
+}
